@@ -2,8 +2,7 @@
 
 #### Add the new submodule
 ```
-$ git submodule add git://example.com/remote/path/to/repo.
-$ git vim/bundle/one-submodule
+$ git submodule add git://example.com/remote/path/to/repo.git vim/bundle/one-submodule
 ```
 #### Initialize the submodule
 ```
